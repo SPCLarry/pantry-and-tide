@@ -153,7 +153,7 @@ export default function App() {
       {activeTab === 'recipes' && (
         <>
           <div className="section-head">
-            <h2 className="font-display">Scout Za&apos;atar Atelier</h2>
+            <h2 className="font-display">Personal Recipe Atelier</h2>
             <span className="section-pill">{allRecipes.length} Recipes</span>
           </div>
 

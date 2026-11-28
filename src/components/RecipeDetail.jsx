@@ -109,6 +109,7 @@ export default function RecipeDetail({
   const [completedSteps, setCompletedSteps] = useState({});
   const [addedToast, setAddedToast] = useState(false);
 
+  const fishOptions = recipe.fishOptions || ['mackerel', 'herring', 'yellowfin'];
   const activeFish = recipe.supportsFishSwap ? fishProfiles[selectedFishId] : null;
   const activeCost = activeFish ? activeFish.costPerServing : recipe.costPerServing;
 
@@ -177,6 +178,47 @@ export default function RecipeDetail({
           {recipe.story}
         </p>
 
+        {/* Nutrition & Make-Ahead Highlights (for hearty stews & meal-prep dishes) */}
+        {(recipe.nutritionBadges || recipe.crockPotNote) && (
+          <div className="editorial-card" style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            {recipe.nutritionBadges && (
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '7px' }}>
+                {recipe.nutritionBadges.map((badge, i) => (
+                  <span
+                    key={i}
+                    className="font-mono"
+                    style={{
+                      fontSize: '0.74rem',
+                      fontWeight: 700,
+                      padding: '4px 10px',
+                      borderRadius: '999px',
+                      background: i === 0 ? '#E5ECD9' : '#F7F1E5',
+                      color: i === 0 ? '#4A6136' : '#132A3A',
+                      border: '1px solid rgba(19, 42, 58, 0.12)',
+                    }}
+                  >
+                    {badge}
+                  </span>
+                ))}
+              </div>
+            )}
+            {recipe.crockPotNote && (
+              <div
+                style={{
+                  background: '#F9EED3',
+                  border: '1px solid rgba(217, 155, 38, 0.35)',
+                  borderRadius: '12px',
+                  padding: '10px 12px',
+                  fontSize: '0.82rem',
+                  color: '#132A3A',
+                }}
+              >
+                <strong>Crock-Pot / Oven Option:</strong> {recipe.crockPotNote}
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Fish & Walmart Swap Studio */}
         {(recipe.supportsFishSwap || recipe.supportsWalmartSwap) && (
           <div className="editorial-card">
@@ -186,14 +228,14 @@ export default function RecipeDetail({
 
             {recipe.supportsFishSwap && (
               <>
-                <div className="segmented-control">
-                  {['mackerel', 'herring', 'yellowfin'].map((fid) => (
+                <div className="segmented-control" style={{ gridTemplateColumns: `repeat(${fishOptions.length}, 1fr)` }}>
+                  {fishOptions.map((fid) => (
                     <button
                       key={fid}
                       className={`segment-btn ${selectedFishId === fid ? 'active' : ''}`}
                       onClick={() => setSelectedFishId(fid)}
                     >
-                      {fishProfiles[fid].shortName}
+                      {fishProfiles[fid]?.shortName}
                     </button>
                   ))}
                 </div>
@@ -391,6 +433,7 @@ export default function RecipeDetail({
               fishProfiles={fishProfiles}
               selectedFishId={selectedFishId}
               dailyGoal={dailyOmegaGoal}
+              fishIds={fishOptions}
             />
           </div>
         )}
@@ -407,6 +450,7 @@ export default function RecipeDetail({
         <CostSavingsCard
           homemadeCost={activeCost}
           scoutCost={recipe.scoutComparePrice || 7.5}
+          compareLabel={recipe.compareLabel || 'Scout Online Avg'}
         />
       </div>
     </div>

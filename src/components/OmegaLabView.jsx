@@ -9,7 +9,12 @@ export default function OmegaLabView({
   onLogOmega,
   onResetOmega,
 }) {
-  const fishes = [fishProfiles.mackerel, fishProfiles.herring, fishProfiles.yellowfin];
+  const fishes = [
+    fishProfiles.mackerel,
+    fishProfiles.salmon,
+    fishProfiles.herring,
+    fishProfiles.yellowfin,
+  ].filter(Boolean);
 
   return (
     <div style={{ padding: '0 20px 24px', display: 'flex', flexDirection: 'column', gap: '16px' }}>
@@ -43,7 +48,7 @@ export default function OmegaLabView({
           <strong className="font-mono">{dailyOmegaGoal}g</strong> daily Omega-3 target.
         </p>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '8px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '8px' }}>
           {fishes.map((fish) => (
             <button
               key={fish.id}
@@ -78,6 +83,7 @@ export default function OmegaLabView({
           fishProfiles={fishProfiles}
           selectedFishId="mackerel"
           dailyGoal={dailyOmegaGoal}
+          fishIds={['mackerel', 'salmon', 'herring', 'yellowfin']}
         />
       </div>
 

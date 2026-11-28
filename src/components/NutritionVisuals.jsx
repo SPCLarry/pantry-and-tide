@@ -1,7 +1,8 @@
 import React from 'react';
 
-export function OmegaMercuryChart({ fishProfiles, selectedFishId, dailyGoal = 1.5 }) {
-  const fishes = [fishProfiles.mackerel, fishProfiles.herring, fishProfiles.yellowfin];
+export function OmegaMercuryChart({ fishProfiles, selectedFishId, dailyGoal = 1.5, fishIds }) {
+  const ids = fishIds || ['mackerel', 'herring', 'yellowfin'];
+  const fishes = ids.map((id) => fishProfiles[id]).filter(Boolean);
   const maxOmega = 2.6;
   const maxMercury = 0.42;
 
@@ -204,7 +205,7 @@ export function FlavorRadarSvg({ profile }) {
   );
 }
 
-export function CostSavingsCard({ homemadeCost, scoutCost = 7.5 }) {
+export function CostSavingsCard({ homemadeCost, scoutCost = 7.5, compareLabel = 'Scout Online Avg' }) {
   const savedPerServing = Math.max(0, scoutCost - homemadeCost);
   const pctSaved = Math.round((savedPerServing / scoutCost) * 100);
   const yearlySavings = Math.round(savedPerServing * 4 * 52);
@@ -228,7 +229,7 @@ export function CostSavingsCard({ homemadeCost, scoutCost = 7.5 }) {
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px', marginBottom: '10px' }}>
         <div style={{ background: '#FCF9F2', padding: '10px 12px', borderRadius: '12px', border: '1px solid rgba(19,42,58,0.08)' }}>
-          <div style={{ fontSize: '0.72rem', color: '#4C5D68' }}>Scout Online Avg</div>
+          <div style={{ fontSize: '0.72rem', color: '#4C5D68' }}>{compareLabel}</div>
           <div className="font-mono" style={{ fontSize: '1.15rem', fontWeight: 700, color: '#8F2437', textDecoration: 'line-through' }}>
             ${scoutCost.toFixed(2)}
           </div>
@@ -241,7 +242,7 @@ export function CostSavingsCard({ homemadeCost, scoutCost = 7.5 }) {
         </div>
       </div>
       <p style={{ margin: 0, fontSize: '0.78rem', color: '#132A3A' }}>
-        Eating this 4× a week saves roughly <strong className="font-mono">${yearlySavings}/year</strong> while giving you full control over fish quality and mercury levels.
+        Making this 4× a week saves roughly <strong className="font-mono">${yearlySavings}/year</strong> while maximizing whole-food nutrition.
       </p>
     </div>
   );

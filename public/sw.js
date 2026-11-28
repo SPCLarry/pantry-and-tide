@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pantry-and-tide-v1';
+const CACHE_NAME = 'pantry-and-tide-v1.1';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

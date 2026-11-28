@@ -1,6 +1,6 @@
 {
   "appMeta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "dailyOmega3GoalGrams": 1.5,
     "scoutRetailPrice": 7.5
   },
@@ -20,6 +20,21 @@
       "flavorNote": "Buttery, tender, naturally rich. Pairs effortlessly with bright citrusy Za'atar crunch and morning steel-cut oats.",
       "cautionNote": "Always buy Atlantic or Pacific Chub Mackerel (never King Mackerel)."
     },
+    "salmon": {
+      "id": "salmon",
+      "name": "Wild-Caught Salmon Fillets",
+      "shortName": "Wild Salmon",
+      "badge": "Vitamin D + Omega-3",
+      "walmartPick": "Great Value Wild-Caught Pink or Sockeye Salmon Fillets, frozen bag (~$3.25/portion)",
+      "servingGrams": 140,
+      "omega3Grams": 2.1,
+      "mercuryPpm": 0.022,
+      "proteinGrams": 31,
+      "calories": 265,
+      "costPerServing": 3.85,
+      "flavorNote": "Lush, flaky, subtly sweet. Poaches gently in lemon-garlic tomato broth and stays tender on reheat.",
+      "cautionNote": "Ultra-low mercury (0.022 ppm) and one of the richest natural sources of Vitamin D and B12."
+    },
     "herring": {
       "id": "herring",
       "name": "Atlantic Herring Fillets",
@@ -34,6 +49,21 @@
       "costPerServing": 2.45,
       "flavorNote": "Delicate, subtly smoky or savory. Drizzle with 1 tbsp fresh EVOO if using kippered fillets in brine.",
       "cautionNote": "One of the lowest-mercury, highest-Omega-3 fish in the sea."
+    },
+    "cod": {
+      "id": "cod",
+      "name": "Wild Pacific Cod Fillets",
+      "shortName": "Pacific Cod",
+      "badge": "Lean & Mild",
+      "walmartPick": "Great Value Wild-Caught Pacific Cod Fillets, frozen (~$2.80/portion)",
+      "servingGrams": 140,
+      "omega3Grams": 0.35,
+      "mercuryPpm": 0.111,
+      "proteinGrams": 28,
+      "calories": 145,
+      "costPerServing": 3.35,
+      "flavorNote": "Clean, mild, large snowy flakes that soak up lemon, garlic, olive oil, and briny Kalamata olives.",
+      "cautionNote": "Low mercury and very high lean protein; pair with extra virgin olive oil for healthy fats."
     },
     "yellowfin": {
       "id": "yellowfin",
@@ -63,10 +93,12 @@
       "cookMinutes": 0,
       "defaultServings": 1,
       "defaultFish": "mackerel",
+      "fishOptions": ["mackerel", "herring", "yellowfin"],
       "supportsFishSwap": true,
       "supportsWalmartSwap": true,
       "costPerServing": 2.95,
       "scoutComparePrice": 7.5,
+      "compareLabel": "Scout Online Avg",
       "story": "Takes everything addictive about Scout's Za'atar Tuna kit—golden olive oil, herbaceous thyme-coriander warmth, tangy brightness, and shattering chickpea-pepita crunch—and swaps in buttery Atlantic Mackerel or Herring to clear your 1.5g daily Omega-3 goal in a single tin.",
       "flavorProfile": {
         "umami": 92,
@@ -137,7 +169,394 @@
           "title": "Fold Gently & Pair",
           "durationSeconds": 0,
           "visualCue": "Every forkful gets fish, oil, and crunch",
-          "body": "Flake the fish just slightly with a fork so the thyme, oregano, coriander, and sesame cling to the olive oil. Enjoy alongside your morning steel-cut oatmeal and fruit for a 2.2g Omega-3 powerhouse breakfast."
+          "body": "Flake the fish just slightly with a fork so the thyme, oregano, coriander, and sesame cling to the olive oil. Enjoy alongside steel-cut oatmeal and fruit for a 2.2g Omega-3 powerhouse meal."
+        }
+      ]
+    },
+    {
+      "id": "greek-lemon-chicken-stew",
+      "title": "Greek Lemon-Chicken & White Bean Stew",
+      "subtitle": "Avgolemono-Style · Baby Potatoes & Spinach · 4 Bowls",
+      "tag": "Hearty Stew",
+      "accent": "#4A6136",
+      "heroImage": "./images/greek-lemon-chicken-stew.jpg",
+      "prepMinutes": 10,
+      "cookMinutes": 35,
+      "defaultServings": 4,
+      "defaultFish": null,
+      "supportsFishSwap": false,
+      "supportsWalmartSwap": false,
+      "costPerServing": 3.15,
+      "scoutComparePrice": 12.5,
+      "compareLabel": "Bistro Bowl Avg",
+      "nutritionBadges": ["42g Protein", "10g Fiber", "High Folate & Vit K", "3-Min Reheat"],
+      "crockPotNote": "Add chicken, halved baby potatoes, carrots, onion, garlic, oregano, thyme, and broth to a Crock-Pot. Cook on LOW 5–6 hrs (or HIGH 3 hrs). Shred chicken, stir in cannellini beans & spinach for the last 10 mins, then finish off-heat with Greek yogurt, lemon juice, and olive oil.",
+      "story": "Inspired by classic Greek Avgolemono, this deeply savory lemon-herb stew swaps finicky egg-tempering for thick Greek yogurt so every bowl reheats velvety smooth. Tender chicken thighs, halved tiny yellow and red potatoes, creamy cannellini beans, and wilted spinach deliver complete comfort and nutrition.",
+      "flavorProfile": {
+        "umami": 90,
+        "tang": 94,
+        "herbal": 92,
+        "crunch": 45,
+        "richness": 86,
+        "value": 95
+      },
+      "ingredients": [
+        {
+          "name": "Boneless Skinless Chicken Thighs (trimmed)",
+          "amount": 1.5,
+          "unit": "lbs",
+          "aisle": "Meat & Poultry",
+          "note": "Thighs stay juicy on reheat and bring extra iron & zinc."
+        },
+        {
+          "name": "Tiny Yellow & Red Baby Potatoes (halved)",
+          "amount": 1,
+          "unit": "lb",
+          "aisle": "Produce",
+          "note": "Skin-on for extra potassium and fiber—no peeling needed."
+        },
+        {
+          "name": "Cannellini (White Kidney) Beans, rinsed",
+          "amount": 1,
+          "unit": "can (15 oz)",
+          "aisle": "Canned Goods",
+          "note": "Mash a few beans against the pot to naturally thicken the broth."
+        },
+        {
+          "name": "Fresh Baby Spinach",
+          "amount": 4,
+          "unit": "cups",
+          "aisle": "Produce",
+          "note": "Wilts right into the hot broth for Vitamin K, magnesium & folate."
+        },
+        {
+          "name": "Carrots & Yellow Onion, diced",
+          "amount": 2,
+          "unit": "cups total",
+          "aisle": "Produce",
+          "note": "2 medium carrots + 1 medium onion."
+        },
+        {
+          "name": "Garlic Cloves, minced",
+          "amount": 5,
+          "unit": "cloves",
+          "aisle": "Produce",
+          "note": "Bloom gently in olive oil until fragrant."
+        },
+        {
+          "name": "Low-Sodium Chicken Broth",
+          "amount": 4,
+          "unit": "cups",
+          "aisle": "Canned Goods",
+          "note": "Or bone broth for an extra 8g protein per bowl."
+        },
+        {
+          "name": "Greek Oregano (2 tsp) & Dried Dill (1 tsp)",
+          "amount": 3,
+          "unit": "tsp total",
+          "aisle": "Spices & Baking",
+          "note": "Use fresh chopped dill at the end if you have it!"
+        },
+        {
+          "name": "Plain Whole-Milk Greek Yogurt",
+          "amount": 0.5,
+          "unit": "cup",
+          "aisle": "Dairy",
+          "note": "Swirled in off-heat for velvety Avgolemono creaminess."
+        },
+        {
+          "name": "Fresh Lemons (zest + juice)",
+          "amount": 2,
+          "unit": "lemons",
+          "aisle": "Produce",
+          "note": "Zest first, then juice (~1/3 cup fresh lemon juice)."
+        },
+        {
+          "name": "Extra Virgin Olive Oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "aisle": "Oils & Vinegars",
+          "note": "2 tbsp for sautéing + 1 tbsp drizzled over the finished stew."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Build the Garlic-Herb Base",
+          "durationSeconds": 300,
+          "visualCue": "Translucent onions & golden fragrant garlic",
+          "body": "Warm 2 tbsp extra virgin olive oil in a Dutch oven or deep pot over medium heat. Sauté diced onion and carrots with a pinch of salt for 5 minutes until softened, then stir in minced garlic, dried oregano, and black pepper for 45 seconds."
+        },
+        {
+          "title": "Simmer Chicken & Baby Potatoes",
+          "durationSeconds": 1200,
+          "visualCue": "Fork-tender baby potatoes & golden broth",
+          "body": "Nestle in the chicken thighs, halved tiny yellow and red potatoes, and chicken broth. Bring to a gentle boil, reduce heat to low, cover, and simmer 20 minutes until chicken is tender (165°F+) and potatoes pierce effortlessly."
+        },
+        {
+          "title": "Shred & Fold in Beans + Spinach",
+          "durationSeconds": 300,
+          "visualCue": "Emerald ribbons of spinach in creamy bean broth",
+          "body": "Pull chicken out briefly to shred into hearty bite-sized chunks with two forks, then return it to the pot along with the rinsed cannellini beans. Simmer uncovered 5 minutes, lightly mashing a spoonful of beans for body, then stir in baby spinach until wilted."
+        },
+        {
+          "title": "Finish with Lemon, Greek Yogurt & EVOO",
+          "durationSeconds": 0,
+          "visualCue": "Silky pale-gold lemon-herb broth",
+          "body": "Turn off the heat. Whisk Greek yogurt with the fresh lemon juice, lemon zest, and a ladle of warm broth in a small bowl to temper, then stir smoothly back into the pot with dill and the final tablespoon of EVOO. Portion into 4 glass containers; reheats in 3 minutes."
+        }
+      ]
+    },
+    {
+      "id": "aegean-turkey-lentil-potage",
+      "title": "Aegean Turkey, Lentil & Sweet Potato Potage",
+      "subtitle": "High-Fiber Iron & Potassium Powerhouse · 4 Bowls",
+      "tag": "Hearty Stew",
+      "accent": "#8F2437",
+      "heroImage": "./images/aegean-turkey-lentil-potage.jpg",
+      "prepMinutes": 12,
+      "cookMinutes": 35,
+      "defaultServings": 4,
+      "defaultFish": null,
+      "supportsFishSwap": false,
+      "supportsWalmartSwap": false,
+      "costPerServing": 3.25,
+      "scoutComparePrice": 13.0,
+      "compareLabel": "Bistro Bowl Avg",
+      "nutritionBadges": ["44g Protein", "14g Fiber", "Iron + Magnesium + Vit A", "3-Min Reheat"],
+      "crockPotNote": "Brown the ground turkey with onion & garlic for 5 minutes in a skillet, then transfer everything except kale, feta, and olives into a Crock-Pot. Cook on LOW 5–6 hrs (or HIGH 3 hrs). Stir in chopped kale for the final 15 minutes and top with feta, walnuts & olives.",
+      "story": "An ultra-filling Greek-Mediterranean potage built for complete micronutrient coverage: lean ground turkey, earthy green lentils, diced sweet potato, crushed tomatoes, and dark curly kale—crowned with tangy feta, briny Kalamata olives, and crunchy walnuts.",
+      "flavorProfile": {
+        "umami": 95,
+        "tang": 84,
+        "herbal": 90,
+        "crunch": 72,
+        "richness": 88,
+        "value": 96
+      },
+      "ingredients": [
+        {
+          "name": "Lean Ground Turkey (93/7)",
+          "amount": 1.25,
+          "unit": "lbs",
+          "aisle": "Meat & Poultry",
+          "note": "High protein & B-vitamins while staying light."
+        },
+        {
+          "name": "Dry Green or Brown Lentils, rinsed",
+          "amount": 1,
+          "unit": "cup",
+          "aisle": "Canned Goods",
+          "note": "Holds its shape in stew and packs huge iron, folate & fiber."
+        },
+        {
+          "name": "Sweet Potato, peeled & cubed (½-inch)",
+          "amount": 1,
+          "unit": "large (~12 oz)",
+          "aisle": "Produce",
+          "note": "Adds natural sweetness, beta-carotene (Vit A), and potassium."
+        },
+        {
+          "name": "Curly or Lacinato Kale, stems removed & chopped",
+          "amount": 4,
+          "unit": "cups",
+          "aisle": "Produce",
+          "note": "Stays hearty and vibrant even after reheating."
+        },
+        {
+          "name": "Fire-Roasted Diced Tomatoes",
+          "amount": 1,
+          "unit": "can (14.5 oz)",
+          "aisle": "Canned Goods",
+          "note": "Vitamin C boosts iron absorption from the lentils & kale."
+        },
+        {
+          "name": "Onion, Celery & Garlic",
+          "amount": 2,
+          "unit": "cups + 5 cloves",
+          "aisle": "Produce",
+          "note": "1 medium onion, 2 celery stalks, 5 minced garlic cloves."
+        },
+        {
+          "name": "Chicken or Vegetable Broth",
+          "amount": 4.5,
+          "unit": "cups",
+          "aisle": "Canned Goods",
+          "note": "Add an extra splash when reheating if lentils thicken overnight."
+        },
+        {
+          "name": "Greek Oregano (2 tsp), Bay Leaf (1) & Cumin (1/2 tsp)",
+          "amount": 2.5,
+          "unit": "tsp + 1 leaf",
+          "aisle": "Spices & Baking",
+          "note": "Warm, aromatic Aegean herb profile."
+        },
+        {
+          "name": "Crumbled Feta, Kalamata Olives & Chopped Walnuts",
+          "amount": 0.5,
+          "unit": "cup total",
+          "aisle": "Dairy",
+          "note": "Scatter on top after reheating for salty, creamy crunch + plant Omega-3."
+        },
+        {
+          "name": "Extra Virgin Olive Oil & Fresh Lemon",
+          "amount": 2,
+          "unit": "tbsp EVOO + 1 lemon",
+          "aisle": "Oils & Vinegars",
+          "note": "Lemon zest & juice wake up the earthy lentils right before serving."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Brown the Turkey & Aromatics",
+          "durationSeconds": 420,
+          "visualCue": "Deep golden browned edges on the turkey",
+          "body": "Heat 2 tbsp olive oil in a large pot over medium-high heat. Add ground turkey, diced onion, and celery with 1 tsp sea salt. Cook 7 minutes, breaking up the turkey until lightly caramelized, then stir in minced garlic, oregano, and cumin for 1 minute."
+        },
+        {
+          "title": "Simmer Lentils & Sweet Potato",
+          "durationSeconds": 1500,
+          "visualCue": "Tender lentils & velvety sweet potato cubes",
+          "body": "Add rinsed lentils, cubed sweet potato, fire-roasted tomatoes (with juices), bay leaf, and broth. Bring to a boil, then lower to a gentle simmer, cover, and cook 25 minutes until lentils and sweet potatoes are tender."
+        },
+        {
+          "title": "Wilt the Kale & Brighten",
+          "durationSeconds": 240,
+          "visualCue": "Rich ruby-gold stew studded with deep green kale",
+          "body": "Remove the bay leaf. Stir in chopped kale and simmer uncovered 4 minutes until tender. Turn off the heat and stir in fresh lemon zest and juice."
+        },
+        {
+          "title": "Crown & Portion",
+          "durationSeconds": 0,
+          "visualCue": "Contrast of white feta, dark olives & toasted walnuts",
+          "body": "Ladle into 4 meal-prep bowls. Store feta, Kalamata olives, and walnuts in a small side container so you can scatter them fresh over each reheated bowl with a finishing drizzle of extra virgin olive oil."
+        }
+      ]
+    },
+    {
+      "id": "greek-salmon-chickpea-stew",
+      "title": "Coastal Greek Salmon & Chickpea Stew",
+      "subtitle": "Psarosoupa-Style · 2.1g Omega-3 & Baby Potatoes · 4 Bowls",
+      "tag": "Omega-3 Stew",
+      "accent": "#1B4B66",
+      "heroImage": "./images/greek-salmon-chickpea-stew.jpg",
+      "prepMinutes": 10,
+      "cookMinutes": 25,
+      "defaultServings": 4,
+      "defaultFish": "salmon",
+      "fishOptions": ["salmon", "mackerel", "cod"],
+      "supportsFishSwap": true,
+      "supportsWalmartSwap": false,
+      "costPerServing": 3.85,
+      "scoutComparePrice": 15.0,
+      "compareLabel": "Coastal Bistro Avg",
+      "nutritionBadges": ["40g Protein", "2.1g Omega-3", "Vitamin D + B12 + Potassium", "3-Min Reheat"],
+      "crockPotNote": "Best made in one pot (only 25 mins!), or oven-baked at 400°F in a covered Dutch oven for 25 mins, then nestle salmon into the hot stew for the final 8 minutes so the fish stays silky and never overcooks.",
+      "story": "A sun-drenched Greek coastal fish stew (Psarosoupa) where wild-caught salmon poaches gently in an aromatic olive-oil, garlic, oregano, and crushed-tomato broth with chickpeas, tiny red and yellow baby potatoes, dark greens, and briny Kalamata olives.",
+      "flavorProfile": {
+        "umami": 96,
+        "tang": 88,
+        "herbal": 94,
+        "crunch": 55,
+        "richness": 92,
+        "value": 90
+      },
+      "ingredients": [
+        {
+          "name": "Wild-Caught Salmon Fillets (cut in 1.5-inch chunks)",
+          "fishDynamic": true,
+          "amount": 1.25,
+          "unit": "lbs",
+          "aisle": "Meat & Poultry",
+          "note": "Thawed frozen wild salmon works wonderfully; swap to Mackerel or Cod above!"
+        },
+        {
+          "name": "Tiny Yellow & Red Baby Potatoes (halved)",
+          "amount": 1,
+          "unit": "lb",
+          "aisle": "Produce",
+          "note": "Or swap in cubed sweet potato for a sweeter coastal twist."
+        },
+        {
+          "name": "Chickpeas, drained & rinsed",
+          "amount": 1,
+          "unit": "can (15 oz)",
+          "aisle": "Canned Goods",
+          "note": "Adds 12g plant protein and steady slow-release fiber."
+        },
+        {
+          "name": "Crushed Tomatoes",
+          "amount": 1,
+          "unit": "can (14.5 oz)",
+          "aisle": "Canned Goods",
+          "note": "Creates a rich, velvety Mediterranean coastal broth."
+        },
+        {
+          "name": "Baby Spinach or Chopped Kale",
+          "amount": 3,
+          "unit": "cups",
+          "aisle": "Produce",
+          "note": "Folded in right before the fish poaches."
+        },
+        {
+          "name": "Yellow Onion & Garlic",
+          "amount": 1,
+          "unit": "onion + 5 cloves",
+          "aisle": "Produce",
+          "note": "Thinly sliced onion melts straight into the broth."
+        },
+        {
+          "name": "Broth (Vegetable, Chicken, or Seafood)",
+          "amount": 3,
+          "unit": "cups",
+          "aisle": "Canned Goods",
+          "note": "Keeps the stew lush and spoonable."
+        },
+        {
+          "name": "Pitted Kalamata Olives, halved",
+          "amount": 0.33,
+          "unit": "cup",
+          "aisle": "Canned Goods",
+          "note": "Adds authentic Greek coastal brininess and polyphenols."
+        },
+        {
+          "name": "Greek Oregano (2 tsp), Dried Thyme (1 tsp) & Bay Leaf",
+          "amount": 3,
+          "unit": "tsp + 1 leaf",
+          "aisle": "Spices & Baking",
+          "note": "Classic Mediterranean herb trio."
+        },
+        {
+          "name": "Extra Virgin Olive Oil & Fresh Lemon",
+          "amount": 3,
+          "unit": "tbsp EVOO + 1 lemon",
+          "aisle": "Oils & Vinegars",
+          "note": "Finish each bowl with fresh lemon juice & olive oil."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Sauté Onion, Garlic & Herbs",
+          "durationSeconds": 240,
+          "visualCue": "Sweetened golden onion ribbons in fragrant oil",
+          "body": "Warm 2 tbsp extra virgin olive oil in a Dutch oven over medium heat. Sauté sliced onion with a pinch of salt for 4 minutes, then stir in minced garlic, oregano, and thyme until fragrant."
+        },
+        {
+          "title": "Simmer Potatoes & Chickpeas",
+          "durationSeconds": 900,
+          "visualCue": "Rich ruby tomato broth & tender baby potatoes",
+          "body": "Pour in crushed tomatoes, broth, bay leaf, halved baby potatoes, and chickpeas. Bring to a simmer, cover, and cook 15 minutes until potatoes are completely fork-tender."
+        },
+        {
+          "title": "Fold in Greens & Gently Poach Fish",
+          "durationSeconds": 360,
+          "visualCue": "Opaque, tender coral-pink fish flakes—never boiled",
+          "body": "Remove the bay leaf and stir in the greens and Kalamata olives. Reduce heat to LOW so the broth barely bubbles. Nestle the seasoned salmon chunks (or cod/mackerel) into the stew, cover, and poach gently for 6 minutes until just flaky."
+        },
+        {
+          "title": "Finish with Lemon & Olive Oil",
+          "durationSeconds": 0,
+          "visualCue": "Glistening golden olive oil rings on top",
+          "body": "Squeeze fresh lemon juice and drizzle the final tablespoon of EVOO over the pot. Portion gently into 4 containers so fish chunks stay whole; reheat gently at 70% power for 2.5–3 minutes."
         }
       ]
     },
@@ -152,10 +571,12 @@
       "cookMinutes": 0,
       "defaultServings": 1,
       "defaultFish": "yellowfin",
+      "fishOptions": ["mackerel", "herring", "yellowfin"],
       "supportsFishSwap": true,
       "supportsWalmartSwap": true,
       "costPerServing": 2.85,
       "scoutComparePrice": 7.5,
+      "compareLabel": "Scout Online Avg",
       "story": "Deconstructed directly from Scout's official label: wild Yellowfin tuna packed in extra virgin olive oil, crowned with a roasted chickpea, pepita, toasted white sesame, thyme, oregano, coriander, and sumac crunchy topper—at less than half the $5–$10 online price.",
       "flavorProfile": {
         "umami": 82,
@@ -225,7 +646,8 @@
       "supportsWalmartSwap": true,
       "costPerServing": 0.42,
       "scoutComparePrice": 2.5,
-      "story": "The heart and soul of Scout's Za'atar flavor—built from 100% Walmart-friendly ingredients so you never have to special-order pre-mixed Za'atar again. One 25-minute batch fills a mason jar for two weeks of effortless breakfasts.",
+      "compareLabel": "Specialty Topper Avg",
+      "story": "The heart and soul of Scout's Za'atar flavor—built from 100% Walmart-friendly ingredients so you never have to special-order pre-mixed Za'atar again. One 25-minute batch fills a mason jar for two weeks of effortless meals.",
       "flavorProfile": {
         "umami": 75,
         "tang": 92,
