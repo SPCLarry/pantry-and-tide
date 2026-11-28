@@ -1,0 +1,18 @@
+{
+  "name": "Pantry & Tide — Personal Recipe Atelier",
+  "short_name": "Pantry & Tide",
+  "description": "Personal nutrient-dense seafood & pantry recipe book with Omega-3 tracking, Walmart swaps, and offline cooking mode.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F1E5",
+  "theme_color": "#132A3A",
+  "icons": [
+    {
+      "src": "./icons/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

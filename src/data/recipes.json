@@ -1,0 +1,333 @@
+{
+  "appMeta": {
+    "version": "1.0.0",
+    "dailyOmega3GoalGrams": 1.5,
+    "scoutRetailPrice": 7.5
+  },
+  "fishProfiles": {
+    "mackerel": {
+      "id": "mackerel",
+      "name": "Atlantic Mackerel in EVOO",
+      "shortName": "Mackerel",
+      "badge": "Best Daily Driver",
+      "walmartPick": "King Oscar Skinless & Boneless Mackerel in Olive Oil (~$2.78)",
+      "servingGrams": 115,
+      "omega3Grams": 2.2,
+      "mercuryPpm": 0.05,
+      "proteinGrams": 23,
+      "calories": 360,
+      "costPerServing": 2.95,
+      "flavorNote": "Buttery, tender, naturally rich. Pairs effortlessly with bright citrusy Za'atar crunch and morning steel-cut oats.",
+      "cautionNote": "Always buy Atlantic or Pacific Chub Mackerel (never King Mackerel)."
+    },
+    "herring": {
+      "id": "herring",
+      "name": "Atlantic Herring Fillets",
+      "shortName": "Herring",
+      "badge": "Ultra-Value Omega-3",
+      "walmartPick": "King Oscar / Polar Kipper Snacks or Herring in Oil (~$2.12)",
+      "servingGrams": 100,
+      "omega3Grams": 1.9,
+      "mercuryPpm": 0.078,
+      "proteinGrams": 21,
+      "calories": 325,
+      "costPerServing": 2.45,
+      "flavorNote": "Delicate, subtly smoky or savory. Drizzle with 1 tbsp fresh EVOO if using kippered fillets in brine.",
+      "cautionNote": "One of the lowest-mercury, highest-Omega-3 fish in the sea."
+    },
+    "yellowfin": {
+      "id": "yellowfin",
+      "name": "Yellowfin Tuna in EVOO",
+      "shortName": "Yellowfin (1:1)",
+      "badge": "Exact Scout Copy",
+      "walmartPick": "Genova Yellowfin Tuna in Olive Oil, 5 oz (~$2.48)",
+      "servingGrams": 142,
+      "omega3Grams": 0.28,
+      "mercuryPpm": 0.354,
+      "proteinGrams": 29,
+      "calories": 335,
+      "costPerServing": 2.85,
+      "flavorNote": "Meaty, firm, mild — the exact 1-to-1 texture and flavor of Scout's original Za'atar kit.",
+      "cautionNote": "Moderate mercury (~7x higher than Atlantic Mackerel). Best kept as an occasional treat rather than daily breakfast."
+    }
+  },
+  "recipes": [
+    {
+      "id": "mackerel-zaatar-upgrade",
+      "title": "Low-Mercury Mackerel Za'atar",
+      "subtitle": "Daily Omega-3 Upgrade · 7× Less Mercury",
+      "tag": "Daily Driver",
+      "accent": "#132A3A",
+      "heroImage": "./images/mackerel-hero.jpg",
+      "prepMinutes": 4,
+      "cookMinutes": 0,
+      "defaultServings": 1,
+      "defaultFish": "mackerel",
+      "supportsFishSwap": true,
+      "supportsWalmartSwap": true,
+      "costPerServing": 2.95,
+      "scoutComparePrice": 7.5,
+      "story": "Takes everything addictive about Scout's Za'atar Tuna kit—golden olive oil, herbaceous thyme-coriander warmth, tangy brightness, and shattering chickpea-pepita crunch—and swaps in buttery Atlantic Mackerel or Herring to clear your 1.5g daily Omega-3 goal in a single tin.",
+      "flavorProfile": {
+        "umami": 92,
+        "tang": 85,
+        "herbal": 90,
+        "crunch": 95,
+        "richness": 88,
+        "value": 94
+      },
+      "ingredients": [
+        {
+          "name": "Atlantic Mackerel Fillets in Extra Virgin Olive Oil",
+          "fishDynamic": true,
+          "amount": 1,
+          "unit": "tin (4.25 oz)",
+          "aisle": "Canned Seafood",
+          "note": "Keep the golden olive oil—it carries the Za'atar aromatics!"
+        },
+        {
+          "name": "Homemade Za'atar Crunchy Topper",
+          "amount": 3,
+          "unit": "tbsp",
+          "aisle": "Pantry Prep",
+          "note": "From your pre-made jar; add right before eating for max crunch."
+        },
+        {
+          "name": "Fresh Lemon Zest (or tiny squeeze)",
+          "amount": 0.5,
+          "unit": "tsp",
+          "aisle": "Produce",
+          "walmartSwapNote": "Essential with oily fish—cuts richness and boosts sumac tang."
+        },
+        {
+          "name": "Extra Virgin Olive Oil (optional drizzle)",
+          "amount": 1,
+          "unit": "tsp",
+          "aisle": "Oils & Vinegars",
+          "note": "Only needed if using water/brine-packed herring or drained fish."
+        },
+        {
+          "name": "Flaky Sea Salt",
+          "amount": 1,
+          "unit": "pinch",
+          "aisle": "Spices & Baking",
+          "note": "Taste first; tinned fish already brings gentle salinity."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Crack & Warm the Tin (Optional)",
+          "durationSeconds": 0,
+          "visualCue": "Glistening silver fillets in golden oil",
+          "body": "Peel back the tin of Atlantic Mackerel (or Herring). Leave 1 to 1.5 tablespoons of the extra virgin olive oil right in the tin or transfer gently into a small ceramic bowl so the fillets stay in lush, flaky ribbons."
+        },
+        {
+          "title": "Brighten with Citrus",
+          "durationSeconds": 0,
+          "visualCue": "Bright yellow zest oils misting the surface",
+          "body": "Microplane a whisper of fresh lemon zest (or add a 3-drop squeeze of lemon juice) directly over the fish. Rich Omega-3 fish loves a sharp acidic lift—this unlocks the same bright finish Scout achieves with sumac."
+        },
+        {
+          "title": "Crown with Za'atar Crunchy Topper",
+          "durationSeconds": 0,
+          "visualCue": "High-contrast crunch over silky fish",
+          "body": "Spoon 3 generous tablespoons of your pre-made Za'atar Crunchy Topper over the top right before eating. Never pre-mix hours ahead, or the roasted chickpeas will lose their signature snap."
+        },
+        {
+          "title": "Fold Gently & Pair",
+          "durationSeconds": 0,
+          "visualCue": "Every forkful gets fish, oil, and crunch",
+          "body": "Flake the fish just slightly with a fork so the thyme, oregano, coriander, and sesame cling to the olive oil. Enjoy alongside your morning steel-cut oatmeal and fruit for a 2.2g Omega-3 powerhouse breakfast."
+        }
+      ]
+    },
+    {
+      "id": "scout-tuna-1to1",
+      "title": "Scout Yellowfin Za'atar Copy",
+      "subtitle": "1:1 Faithful Reverse-Engineered Kit",
+      "tag": "1:1 Clone",
+      "accent": "#B84A27",
+      "heroImage": "./images/scout-tuna-hero.jpg",
+      "prepMinutes": 3,
+      "cookMinutes": 0,
+      "defaultServings": 1,
+      "defaultFish": "yellowfin",
+      "supportsFishSwap": true,
+      "supportsWalmartSwap": true,
+      "costPerServing": 2.85,
+      "scoutComparePrice": 7.5,
+      "story": "Deconstructed directly from Scout's official label: wild Yellowfin tuna packed in extra virgin olive oil, crowned with a roasted chickpea, pepita, toasted white sesame, thyme, oregano, coriander, and sumac crunchy topper—at less than half the $5–$10 online price.",
+      "flavorProfile": {
+        "umami": 82,
+        "tang": 88,
+        "herbal": 92,
+        "crunch": 96,
+        "richness": 74,
+        "value": 92
+      },
+      "ingredients": [
+        {
+          "name": "Yellowfin Tuna in Extra Virgin Olive Oil",
+          "fishDynamic": true,
+          "amount": 1,
+          "unit": "can (5 oz)",
+          "aisle": "Canned Seafood",
+          "note": "Genova Yellowfin in Olive Oil at Walmart is the closest match."
+        },
+        {
+          "name": "Homemade Za'atar Crunchy Topper",
+          "amount": 3.5,
+          "unit": "tbsp",
+          "aisle": "Pantry Prep",
+          "note": "Matches Scout's exact ~25g topper packet ratio."
+        },
+        {
+          "name": "Reserved Tin Extra Virgin Olive Oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "aisle": "Canned Seafood",
+          "note": "Drain off only excess oil if desired; keep 1 tbsp for lush mouthfeel."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Drain Partially, Keep the Gold",
+          "durationSeconds": 0,
+          "visualCue": "Firm, rosy-tan chunks lightly bathed in EVOO",
+          "body": "Open your 5 oz can of Yellowfin Tuna in Extra Virgin Olive Oil. Tilt the lid to drain just the excess oil while keeping roughly 1 tablespoon of olive oil coating the fish."
+        },
+        {
+          "title": "Break into Bite-Sized Flakes",
+          "durationSeconds": 0,
+          "visualCue": "Chunky texture, never mushy",
+          "body": "Transfer to a shallow bowl (or eat straight from the tin!) and gently separate the tuna into generous chunks—avoid mashing it like tuna salad."
+        },
+        {
+          "title": "Dump the Crunchy Za'atar Topper",
+          "durationSeconds": 0,
+          "visualCue": "Crimson-dusted chickpeas, green pepitas & sesame",
+          "body": "Pour 3.5 tablespoons of your Homemade Za'atar Crunchy Topper across the surface. Give it two gentle folds so the olive oil blooms the dried thyme, oregano, coriander, and sumac immediately."
+        }
+      ]
+    },
+    {
+      "id": "zaatar-crunchy-topper",
+      "title": "Za'atar Crunchy Topper Jar",
+      "subtitle": "Master Pantry Prep · 10 Servings per Batch",
+      "tag": "Pantry Base",
+      "accent": "#4A6136",
+      "heroImage": "./images/zaatar-spice-atlas.jpg",
+      "prepMinutes": 10,
+      "cookMinutes": 25,
+      "defaultServings": 10,
+      "defaultFish": null,
+      "supportsFishSwap": false,
+      "supportsWalmartSwap": true,
+      "costPerServing": 0.42,
+      "scoutComparePrice": 2.5,
+      "story": "The heart and soul of Scout's Za'atar flavor—built from 100% Walmart-friendly ingredients so you never have to special-order pre-mixed Za'atar again. One 25-minute batch fills a mason jar for two weeks of effortless breakfasts.",
+      "flavorProfile": {
+        "umami": 75,
+        "tang": 92,
+        "herbal": 98,
+        "crunch": 100,
+        "richness": 65,
+        "value": 99
+      },
+      "ingredients": [
+        {
+          "name": "Canned Chickpeas (rinsed & patted bone-dry)",
+          "amount": 1,
+          "unit": "can (15 oz)",
+          "aisle": "Canned Goods",
+          "note": "Or skip roasting & buy 1.5 cups plain crunchy roasted chickpeas!"
+        },
+        {
+          "name": "Raw Pumpkin Seeds (Pepitas)",
+          "amount": 0.33,
+          "unit": "cup",
+          "aisle": "Nuts & Snacks",
+          "note": "Great Value shelled pepitas in the baking or snack aisle."
+        },
+        {
+          "name": "White Sesame Seeds",
+          "amount": 2,
+          "unit": "tbsp",
+          "aisle": "Spices & Baking",
+          "note": "Toasted in a dry pan until golden & nutty."
+        },
+        {
+          "name": "Dried Thyme Leaves",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "aisle": "Spices & Baking",
+          "note": "Rub between palms to release essential oils."
+        },
+        {
+          "name": "Dried Oregano",
+          "amount": 1,
+          "unit": "tbsp",
+          "aisle": "Spices & Baking",
+          "note": "Mediterranean/Greek oregano gives the boldest aroma."
+        },
+        {
+          "name": "Ground Coriander",
+          "amount": 1.5,
+          "unit": "tsp",
+          "aisle": "Spices & Baking",
+          "note": "Scout's secret warm, citrus-floral spice note."
+        },
+        {
+          "name": "Ground Sumac",
+          "walmartSwapName": "Dried Lemon Peel (1.5 tsp) + Citric Acid (1/4 tsp)",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "walmartSwapAmount": 1.75,
+          "walmartSwapUnit": "tsp total",
+          "aisle": "Spices & Baking",
+          "note": "Gives ruby-red tartness. Toggle Walmart Swap if your store doesn't stock sumac!"
+        },
+        {
+          "name": "Extra Virgin Olive Oil",
+          "amount": 2,
+          "unit": "tsp",
+          "aisle": "Oils & Vinegars",
+          "note": "1 tsp for roasting chickpeas + 1 tsp to bind spices while warm."
+        },
+        {
+          "name": "Fine Sea Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "aisle": "Spices & Baking",
+          "note": "Draws out all the herbal brightness."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Dry & Roast the Chickpeas",
+          "durationSeconds": 1500,
+          "visualCue": "Deep golden, rattling like marbles on the tray",
+          "body": "Preheat oven to 400°F (200°C). Drain and rinse chickpeas, then roll vigorously in a clean kitchen towel until completely dry (rubbing off loose skins helps them crisp). Toss with 1 tsp EVOO and roast 25 minutes, shaking halfway, until crunchy through."
+        },
+        {
+          "title": "Dry-Toast Pepitas & Sesame Seeds",
+          "durationSeconds": 180,
+          "visualCue": "Popping pepitas & warm toasted-nut aroma",
+          "body": "In a dry skillet over medium-low heat, toast the pumpkin seeds and white sesame seeds for 3 minutes, stirring constantly until sesame turns light golden and pepitas begin to puff. Immediately transfer to a mixing bowl so they don't scorch."
+        },
+        {
+          "title": "Bloom & Grind the Homemade Za'atar",
+          "durationSeconds": 0,
+          "visualCue": "Fragrant olive-green & crimson spice dust",
+          "body": "In a small bowl (or mortar & pestle), crush the dried thyme and oregano slightly with your fingers or pestle, then stir in ground coriander, sea salt, and sumac (or the Walmart dried lemon peel + citric acid swap)."
+        },
+        {
+          "title": "Coat While Warm & Jar It",
+          "durationSeconds": 0,
+          "visualCue": "Every chickpea & seed evenly cloaked in herbs",
+          "body": "Combine the hot roasted chickpeas with the toasted pepitas and sesame. Drizzle with the remaining 1 tsp EVOO, toss, and immediately shower with your Za'atar spice mix. Let cool completely on the tray (critical for crunch!), then seal in a glass jar for up to 2 weeks."
+        }
+      ]
+    }
+  ]
+}
